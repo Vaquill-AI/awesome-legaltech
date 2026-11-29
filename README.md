@@ -1026,6 +1026,7 @@ Software for generating, assembling, and reviewing legal documents.
 - [Gavel (formerly Documate)](https://www.gavel.io/) - **[Established]** No-code document automation + online legal product builder used to ship apps in estate planning, family law, real estate, probate, and immigration.
 - [Renamer.ai](https://renamer.ai) - **[AI-Native]** OCR-based file renaming for legal, contract, and HR documents - reads each file's contents and writes a descriptive, content-aware filename in place of scans and generic names.
 - [SquarePact](https://squarepact.com) - **[AI-Native]** Microsoft Word add-in for contract drafting and review in public procurement that detects and fixes formatting drift, broken cross-references and inconsistent defined terms; can run on the user's own agent or API keys.
+- [Destiny Legal NDA Triage](https://nandai.org/workflows/nda-clause-triage-to-pdf-hygiene-to-openmls-handoff) - **[AI-Native]** Local macOS workflow that screens NDA clauses, scrubs PDF metadata, and generates verifiable audit receipts with zero cloud uploads.
 
 ---
 
