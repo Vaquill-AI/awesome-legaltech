@@ -1095,6 +1095,7 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled e-discovery with OCR and metadata extraction.
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled cross-platform e-discovery platform with text extraction, metadata processing, and OCR.
 - [ProofSnap](https://getproofsnap.com) - Browser extension for capturing web pages, chats, and screen recordings as signed evidence packages with per-file SHA-256 hashes, OpenTimestamps anchoring, and EU qualified timestamps; packages can be verified offline without the vendor.
+- [VeilPress](https://lukaslabs.top/veilpress) - Browser-offline PDF redaction and Bates numbering studio that burns redactions into rasterized pixels, strips metadata/EXIF, runs self-hosted WASM OCR on scanned pages, and performs a second-pass Re-OCR verification check without uploading files.
 
 ---
 
