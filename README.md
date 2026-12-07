@@ -1127,6 +1127,7 @@ Software for running a law practice and legal department operations - case manag
 - [Omni Bridgeway](https://omnibridgeway.com/) - **[Established]** Global dispute-finance firm with ~A$3.5B cumulative capital across 11 funds, ASX-listed since 2001.
 - [Qualia](https://www.qualia.com/) - **[Established]** Leading cloud title/escrow/closing platform with Qualia Clear AI for title commitments and curative-task recommendations; >1M professionals.
 - [Doma](https://www.doma.com/) - **[Established]** Machine-learning title underwriting + instant fee balancing integrated with Chase, Wells Fargo, PennyMac; ~83% US residential coverage.
+- [Plexus](https://www.plexus.co) - **[Established]** Legal automation platform for in-house legal teams covering intake and triage, matter management, contract management and marketing compliance review (Australia).
 
 ---
 
