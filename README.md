@@ -1127,6 +1127,7 @@ Software for running a law practice and legal department operations - case manag
 - [Omni Bridgeway](https://omnibridgeway.com/) - **[Established]** Global dispute-finance firm with ~A$3.5B cumulative capital across 11 funds, ASX-listed since 2001.
 - [Qualia](https://www.qualia.com/) - **[Established]** Leading cloud title/escrow/closing platform with Qualia Clear AI for title commitments and curative-task recommendations; >1M professionals.
 - [Doma](https://www.doma.com/) - **[Established]** Machine-learning title underwriting + instant fee balancing integrated with Chase, Wells Fargo, PennyMac; ~83% US residential coverage.
+- [CIFER Vault](https://vault.cifer.network/law-firms/) - **[🇦🇪 UAE/GCC]** Post-quantum zero-key client file room and flat-fee virtual data room for law firms; seals files on-device with AES-256-GCM and NIST FIPS 203 (ML-KEM-768) with split Intel SGX key custody, email-watermarked browser access, exportable audit logs, and UAE data residency.
 
 ---
 
