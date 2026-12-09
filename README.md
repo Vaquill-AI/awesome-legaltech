@@ -1279,6 +1279,7 @@ Resources for evaluating AI and NLP systems on legal tasks.
 - [MLEB (source)](https://github.com/isaacus-dev/mleb) - Evaluation code for the multidomain MLEB leaderboard across 6 jurisdictions.
 - [prinzbench](https://github.com/prinz-ai/prinzbench) - Benchmark ranking LLMs on legal research and obscure-information retrieval.
 - [Open Legal-Answer Benchmark](https://github.com/Vaquill-AI/open-legal-answer-benchmark) - **[🇺🇸 US]** Reproducible benchmark of US legal-answer quality: a committed question set, a standard-library scorer, and deterministic metrics (must-include accuracy, citation-support rate) anyone can rerun. Data CC BY 4.0, code MIT. *(Sponsor)*
+- [MTD-2026](https://huggingface.co/datasets/dhruvwalia/federal-motion-to-dismiss-rulings-2026) - **[🇺🇸 US]** 600 rulings on motions to dismiss from 74 U.S. federal district courts, each with the text of the complaint it decided. We have included dates for each ruling so you can keep only the rulings made public after a model's training cutoff. New rulings are added each month, and earlier months are being collected.
 
 ---
 
