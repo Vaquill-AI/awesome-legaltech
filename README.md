@@ -1160,6 +1160,7 @@ Platforms delivering direct-to-consumer automated legal services, documents, and
 - [Aricase](https://aricase.ai) - **[AI-Native]** 🇬🇧 Employment-tribunal case-builder (England & Wales): guidance, document drafting and next steps, with a human quality check.
 - [CaseValue.law](https://casevalue.law) - **[AI-Native]** Free settlement-value estimator for 16 injury and employment claim types across all 50 states; its Lowball Detector reads an insurance settlement offer letter and compares the offer to the estimate.
 - [CheckLoyer](https://checkloyer.fr) - **[🇫🇷 France]** Free automated check of a French residential rent against the statutory rent cap (loi ELAN, art. 140) where the cap applies; operated by a law firm, with paid lawyer follow-up available.
+- [Prosei AI](https://www.prosei.ai) - **[AI-Native]** Case workspace for self-represented litigants that analyzes court papers, drafts filings with citations, looks up statutes and court rules, and tracks deadlines across case types (US, Canada, UK, Australia, Ireland, India, New Zealand, South Africa).
 
 ---
 
