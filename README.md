@@ -1120,6 +1120,7 @@ Software for running a law practice and legal department operations - case manag
 - [Briefpoint](https://briefpoint.ai/) - **[AI-Native]** Patented AI for drafting discovery requests/responses with "Bridge" client-response automation; used by 1,500+ firms.
 - [Bridge Legal](https://bridgelegal.com/) - **[AI-Native]** Bridgify AI workflow stack for mass-tort and PI firms covering intake, court-required questionnaires, and lifecycle management.
 - [Caddi](https://www.trycaddi.com) - **[AI-Native]** Back-office automation for law firms in which an agent builds workflows from a screen-shared, narrated walkthrough and connects to tools such as iManage, NetDocuments, Clio and Aderant.
+- [LegalOps](https://launchautomation.ai/ai-command-center/legalops) - **[Commercial, US]** Law-firm workflow system with human-reviewed conflict and engagement gates, candidate versus verified deadline records, and a source-cited chronology builder.
 - [Pattern Data](https://patterndata.ai/) - **[AI-Native]** HIPAA-compliant RAG-based engine that reads thousands of pages of medical records to score and structure mass-tort claims.
 - [Steno](https://steno.com/) - **[Established]** Court-reporting agency + Steno Connect remote-deposition platform + "Transcript Genius" AI; closed $46M financing in 2024.
 - [Veritext](https://www.veritext.com/) - **[Established]** National court reporting/deposition firm with Veritext Virtual, realtime transcription, and Exhibit Share.
