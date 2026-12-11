@@ -1095,6 +1095,7 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled e-discovery with OCR and metadata extraction.
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled cross-platform e-discovery platform with text extraction, metadata processing, and OCR.
 - [ProofSnap](https://getproofsnap.com) - Browser extension for capturing web pages, chats, and screen recordings as signed evidence packages with per-file SHA-256 hashes, OpenTimestamps anchoring, and EU qualified timestamps; packages can be verified offline without the vendor.
+- [Textimony](https://textimony.io) - Imports exported message threads (iPhone Messages, Android SMS backups, WhatsApp chat exports, email) into a review workspace where each flagged message, timeline entry and answer links back to the original message and analysis run; exports the full thread as a PDF.
 
 ---
 
