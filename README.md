@@ -286,6 +286,9 @@ Domain-specific encoder models for legal text similarity, classification, and re
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
 ---
+- [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) - **[🇺🇸 US]** Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real USPS Certified Mail with Electronic Return Receipt, legal demand letters, debt validation notices, and court correspondence with CASS address verification, 300 DPI PDF proofs, and a signed Delivery Evidence Vault. Supports Stripe Checkout and HTTP x402 Base USDC.
+
+
 ## Agent Skills
 
 [Agent skills](https://www.anthropic.com/news/skills) — portable instruction sets that load into AI coding agents (Claude Code, Cursor, Codex, and other agentic IDEs) to give them domain expertise for legal work.
