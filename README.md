@@ -1183,6 +1183,7 @@ Tools for regulatory compliance, policy management, financial crime detection, a
 - [MiCAR Whitepaper Linter](https://github.com/sebastianfoerste/micar-whitepaper-linter) - **[🇪🇺 EU]** Deterministic linter for crypto-asset white papers under MiCAR (EU) 2023/1114: 35 rules mapped to Annex I-III with pinpoint citations, a CI action, and a browser playground.
 - [EU AI Act Check](https://i6eal.de/eu-ai-act-check/) - **[🇩🇪 DE]** Free, German-language in-browser self-check that classifies an AI system into the EU AI Act risk classes (prohibited, high-risk, limited, minimal) and lists the resulting obligations; no signup, not legal advice.
 - [EU AI Regulation Decoded](https://euaird.vercel.app/) - **[Open / Academic]** Free practitioner reference mapping EU AI Act obligations to the specific evidence an auditor expects — by role, risk tier, and deadline — with a browser-based audit-readiness checklist and a CC BY 4.0 machine-readable [obligation-to-evidence dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset); not legal advice.
+- [AU Law & Accounting AI Confidentiality Benchmark](https://theaiconsultancy.com.au/legal-accounting-ai-confidentiality-benchmark-australia/) - **[🇦🇺 AU]** Free browser-side confidentiality and Privacy Act 1988 (APP 8, APP 1.7-1.9, APES 110 s 114, TPB Code Item 6, Evidence Act s 118-119) checker for Australian law and accounting firms, with engagement-letter AI clause drafting and a 58-policy December 2026 observational benchmark; no signup, not legal advice.
 
 ---
 
