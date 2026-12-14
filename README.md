@@ -1091,6 +1091,7 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [Reveal AI](https://www.revealdata.com) - **[Established]** AI-powered e-discovery with behavioral analytics and fraud detection.
 - [Exterro](https://www.exterro.com) - **[Established]** End-to-end legal GRC platform with e-discovery and forensics.
 - [Logikcull](https://www.logikcull.com) - **[Established]** Self-service cloud e-discovery for small and mid-size firms.
+- [LegalBates](https://www.legalbates.com/) - **[Free]** Client-side browser PDF utility for sequential Bates numbering, permanent 300-DPI flattened redaction, metadata sanitization, and exhibit merging with no server uploads.
 - [IPRO](https://ipro.com) - **[Established]** E-discovery software for large-scale review and production.
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled e-discovery with OCR and metadata extraction.
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled cross-platform e-discovery platform with text extraction, metadata processing, and OCR.
