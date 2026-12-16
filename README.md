@@ -1160,6 +1160,7 @@ Platforms delivering direct-to-consumer automated legal services, documents, and
 - [Aricase](https://aricase.ai) - **[AI-Native]** 🇬🇧 Employment-tribunal case-builder (England & Wales): guidance, document drafting and next steps, with a human quality check.
 - [CaseValue.law](https://casevalue.law) - **[AI-Native]** Free settlement-value estimator for 16 injury and employment claim types across all 50 states; its Lowball Detector reads an insurance settlement offer letter and compares the offer to the estimate.
 - [CheckLoyer](https://checkloyer.fr) - **[🇫🇷 France]** Free automated check of a French residential rent against the statutory rent cap (loi ELAN, art. 140) where the cap applies; operated by a law firm, with paid lawyer follow-up available.
+- [Fairpakt](https://app.fairpakt.pro) - **[🇪🇪 🇪🇸 🇵🇱 Estonia / Spain / Poland]** Paid check (€7.99 per contract) of residential rental and employment contracts against Estonian, Spanish and Polish law that lists clauses which may conflict with mandatory law, each with the article and an official link; German contracts get general information only, and it is not a law firm and gives no legal advice.
 
 ---
 
