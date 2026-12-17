@@ -1160,6 +1160,7 @@ Platforms delivering direct-to-consumer automated legal services, documents, and
 - [Aricase](https://aricase.ai) - **[AI-Native]** 🇬🇧 Employment-tribunal case-builder (England & Wales): guidance, document drafting and next steps, with a human quality check.
 - [CaseValue.law](https://casevalue.law) - **[AI-Native]** Free settlement-value estimator for 16 injury and employment claim types across all 50 states; its Lowball Detector reads an insurance settlement offer letter and compares the offer to the estimate.
 - [CheckLoyer](https://checkloyer.fr) - **[🇫🇷 France]** Free automated check of a French residential rent against the statutory rent cap (loi ELAN, art. 140) where the cap applies; operated by a law firm, with paid lawyer follow-up available.
+- [Cálculo de Finiquito](https://calculodefiniquito.com.mx) - **[🇲🇽 Mexico]** Free severance & finiquito calculator for Mexico (LFT 2026) — aguinaldo, vacaciones, prima de antigüedad, indemnización and ISR, with the official 2026 tables. Spanish-language UI; no sign-up.
 
 ---
 
