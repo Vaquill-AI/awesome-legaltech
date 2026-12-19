@@ -105,6 +105,7 @@ Commercial and open APIs specifically designed for retrieving case law, statutes
 - [OpenCaseLaw API](https://opencaselaw.ch) - **[🇨🇭 Switzerland]** REST API (no account or API key) covering ~991K Swiss court decisions since 1875 and 21K+ federal and cantonal laws, with a resolved citation graph and bulk download; decision data is CC0.
 
 ---
+- [LLCformation.cc US LLC Fees API & Open Dataset](https://llcformation.cc/open-dataset) - **[🇺🇸 US]** Free, zero-auth REST API (`/api/v1/llc-fees`), embeddable calculator widget, and Remote MCP server (`/api/mcp`) covering official Secretary of State LLC & C-corp filing fees, annual report deadlines, and delayed effective date rules across all 50 states + DC (CC BY 4.0).
 
 ## Machine Learning Datasets & Corpora
 
