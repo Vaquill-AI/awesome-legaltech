@@ -286,6 +286,8 @@ Domain-specific encoder models for legal text similarity, classification, and re
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
 ---
+- [TimeCapture UTBMS MCP](https://github.com/qordjr2037-ctrl/time-capture-utbms-mcp) - Open-source MCP server and zero-login browser auditor for ABA UTBMS/LEDES 1998B legal billing compliance, Outside Counsel Guidelines (OCG) block-billing splits, and narrative rewrites. MIT.
+
 ## Agent Skills
 
 [Agent skills](https://www.anthropic.com/news/skills) — portable instruction sets that load into AI coding agents (Claude Code, Cursor, Codex, and other agentic IDEs) to give them domain expertise for legal work.
