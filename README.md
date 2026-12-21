@@ -193,6 +193,7 @@ Datasets for predicting case outcomes, charges, or penalties from court document
 - [MAUD](https://github.com/TheAtticusProject/maud) - **[🇺🇸 US]** - **[EN]** - M&A contract understanding; 39K questions on merger agreements
 - [ToS;DR](https://tosdr.org/) - **[🌍 Multi]** - **[EN]** - Phenomenal dataset mapping thousands of internet Terms of Service into machine-readable JSON grades and bullets
 - [ContractNLI](https://stanfordnlp.github.io/contract-nli/) - **[🌍]** - **[EN]** - Natural language inference over non-disclosure agreements
+- [Klaritee Focus](https://github.com/Klaritee/klaritee-level-one) - Open-source (AGPL-3.0) headless geometric contract verification engine. Runs locally in `< 0.1s` with zero token spend, zero data retention, exact UTF-16 character offsets, layered SHA-256 receipts, MCP server, and optional UI (6,440 checks, 7 reports, annotated redline).
 ---
 
 ## Legal AI Models & Embeddings
