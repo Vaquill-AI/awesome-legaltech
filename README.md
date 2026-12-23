@@ -3,7 +3,15 @@
   <sup>Sponsored by</sup><br>
   <a href="https://vaquill.ai"><strong>Vaquill AI</strong></a>
   <br>
-  <sub>The most complete US primary law API.</sub>
+  <sub>A legal data lab for AI: US statutes, regulations and case law.</sub>
+  <br>
+  <sub>Available inside&nbsp;
+    <img src=".github/assets/claude.svg" width="14" height="14" alt=""> <a href="https://claude.ai/directory/vaquill-ai-primary-law">Claude</a>&nbsp;&nbsp;
+    <img src=".github/assets/gemini.svg" width="14" height="14" alt=""> <a href="https://docs.cloud.google.com/gemini-enterprise/client/enterprise/connectors#:~:text=Vaquill%20AI%20US%20Law">Gemini Enterprise</a>&nbsp;&nbsp;
+    <img src=".github/assets/harvey.svg" width="14" height="14" alt=""> <a href="https://www.harvey.ai/platform/connector-library">Harvey</a>
+  </sub>
+  <br>
+  <sub><sup>Gemini is a trademark of Google LLC.</sup></sub>
 </div>
 
 ---
@@ -60,27 +68,14 @@ Legal technology (legaltech) is the use of technology and software to provide le
 
 ## Open Source by Vaquill
 
-[Vaquill AI](https://www.vaquill.ai) sponsors and maintains this list. These are our own open-source contributions to the legal commons - open data, open benchmarks, and open tooling, all free to use and self-host. Each is also filed under its category below.
+[Vaquill AI](https://vaquill.ai), a legal data lab for AI, sponsors and maintains this list.
 
-**Data & corpora**
-
-- [Open US Law](https://github.com/Vaquill-AI/open-us-law) - 2M+ sections of US primary law (50-state statutory codes, the US Code, the CFR, and 52 constitutions) normalized to one schema, plus the scrapers that build it. On Hugging Face; CC BY 4.0 data / Apache-2.0 code; quarterly snapshots.
-
-**Benchmarks**
-
-- [Open Legal-Answer Benchmark](https://github.com/Vaquill-AI/open-legal-answer-benchmark) - Reproducible benchmark of US legal-answer quality: a committed question set, a standard-library scorer, and deterministic metrics (must-include accuracy, citation-support rate) anyone can rerun. CC BY 4.0 / MIT.
-
-**Add-ins & apps**
-
-- [Vaquill AI for Word](https://github.com/Vaquill-AI/vaquill-word-addin) - Microsoft Word task-pane add-in for contract review, grounded redlining as native tracked changes, drafting, and US legal research. A community build runs standalone on your own OpenAI or Anthropic key. Apache-2.0.
-- [Vaquill for Google Docs](https://github.com/Vaquill-AI/vaquill-google-docs-addon) - Google Docs sidebar add-on (Svelte 5 + Apps Script) for contract review, clause drafting and rewrite, and grounded chat, with native tracked-change redlines. Apache-2.0.
-
-**MCP servers & integrations**
-
-- [Vaquill MCP](https://github.com/Vaquill-AI/vaquill-mcp) - MCP server over US federal and 50-state law (USC, CFR, state legislation, CourtListener case law).
-- [CourtListener MCP](https://github.com/Vaquill-AI/courtlistener-mcp) - MCP server for the CourtListener database (US federal/state courts, PACER, eCFR) with bring-your-own-key auth.
-- [CanLII MCP](https://github.com/Vaquill-AI/canlii-mcp) - MCP server for the CanLII Canadian legal database with bring-your-own-key auth.
-- [Vaquill Integrations](https://github.com/Vaquill-AI/integrations) - Chatbots (WhatsApp, Slack, Discord, Telegram, Teams), embeddable web widgets, a Chrome extension, and n8n workflows on the Vaquill API. MIT.
+- [Open US Law](https://github.com/Vaquill-AI/open-us-law) - US statutes, regulations and court rules as open data.
+- [Frontier Legal Benchmark](https://github.com/Vaquill-AI/frontier-legal-benchmark) - How well do AI models know US law?
+- [Vaquill MCP](https://github.com/Vaquill-AI/vaquill-mcp) - US statutes, regulations and case law for AI assistants.
+- [CourtListener MCP](https://github.com/Vaquill-AI/courtlistener-mcp) - US federal and state court opinions and dockets.
+- [CanLII MCP](https://github.com/Vaquill-AI/canlii-mcp) - Canadian case law and legislation.
+- [Vaquill AI for Word](https://github.com/Vaquill-AI/vaquill-word-addin) - Contract review and redlining in Microsoft Word.
 
 ---
 
@@ -88,7 +83,7 @@ Legal technology (legaltech) is the use of technology and software to provide le
 
 Commercial and open APIs specifically designed for retrieving case law, statutes, and legal documents into applications.
 
-- [Vaquill AI API](https://vaquill.ai/legal-api) - Self-serve REST API over 1.35M+ US statute sections: the complete US Code, the CFR, all 50 state codes, the Federal Rules, and Executive Orders, with hybrid semantic search, AI-grounded answers, and citation verification. 500 free credits. *(Sponsor)*
+- [Vaquill AI API](https://vaquill.ai/legal-api) - **[🇺🇸 US]** REST API over 7M+ sections of statutes and regulations with official source links, plus 20M+ court opinions. *(Sponsor)*
 - [CourtListener REST API](https://www.courtlistener.com/help/api/) - **[🇺🇸 US]** Free Law Project API over 9M+ opinions, dockets, judges, and RECAP/PACER filings; free tier plus semantic search endpoint (Nov 2025).
 - [LegiScan API](https://legiscan.com/legiscan) - **[🇺🇸 US]** Structured JSON for legislation in all 50 states + Congress; free tier (30K queries/month) with paid plans.
 - [Open States API v3](https://docs.openstates.org/api-v3/) - **[🇺🇸 US]** Free REST API for US state legislators, bills, votes, and committees across 50 states + DC + territories.
@@ -129,7 +124,7 @@ Libraries and scripts for scraping, parsing, and processing legal text to build 
 Large text corpora and jurisdiction-wide raw data dumps for pretraining or fine-tuning legal language models.
 
 - [Pile of Law](https://huggingface.co/datasets/pile-of-law/pile-of-law) - **[🇺🇸 EN]** - **[~256 GB]** - US legal and administrative text; used to train CaseLawBERT
-- [Open US Law](https://github.com/Vaquill-AI/open-us-law) - **[🇺🇸 EN]** - **[2M+]** - 50-state statutory codes, the US Code, the CFR, and 52 constitutions normalized to one schema, plus the open scrapers that build it. On Hugging Face, CC BY 4.0 data / Apache-2.0 scrapers, quarterly snapshots. *(Sponsor)*
+- [Open US Law](https://github.com/Vaquill-AI/open-us-law) - **[🇺🇸 EN]** - **[5M+]** - US statutes, regulations, constitutions and court rules, plus the pipeline that builds it. CC BY-NC 4.0 data, Apache-2.0 code. *(Sponsor)*
 - [MultiLegalPile](https://huggingface.co/datasets/joelito/Multi_Legal_Pile) - **[🌍 24 langs]** - **[689 GB]** - Multilingual legal pretraining corpus from 17 jurisdictions
 - [LeXFiles](https://huggingface.co/datasets/lexlms/lex_files) - **[🌍 6 sys]** - **[19B tokens]** - Massive English legal corpus (EU, CoE, Canada, US, UK, India)
 - [Indian Kanoon Dataset](https://indiankanoon.org) - **[🇮🇳 EN]** - **[Large]** - Indian court judgments and statutes; widely used for Indian legal NLP
@@ -240,7 +235,7 @@ Domain-specific encoder models for legal text similarity, classification, and re
 
 [Model Context Protocol (MCP)](https://modelcontextprotocol.io) servers that connect AI assistants to legal data sources and workflows.
 
-- [Vaquill AI MCP](https://github.com/vaquill-AI/vaquill-mcp) - MCP server that connects Claude / Cursor / Windsurf / VS Code to 8M+ US federal and state court opinions plus the US Code and CFR. *(Sponsor)*
+- [Vaquill AI MCP](https://github.com/Vaquill-AI/vaquill-mcp) - MCP server over US statutes, regulations and case law. *(Sponsor)*
 - [AI Law Radar MCP](https://ailawradar.com/api) - MCP server that lets AI assistants (Claude, Cursor) query a live, primary-sourced register of AI-regulation obligations and deadlines across 13 jurisdictions; returns facts + official source URLs. Free; also a REST API + open data (CC BY 4.0).
 - [Ansvar Gateway](https://ansvar.eu) - **[🇪🇺 Europe]** Hosted MCP gateway (OAuth 2.1) connecting AI assistants (Claude, Copilot, ChatGPT) to European and US laws, regulations, and standards — 46 live jurisdictions with paragraph-level citations to the official publisher; returns an explicit error rather than an uncited answer when a source is unavailable. Includes compliance workflows (DPIA, NIS2/DORA/CRA gap analysis). Free tier.
 - [Revalidata](https://revalidata.com/agents) - Hosted MCP server (OAuth 2.1) that extracts deadlines, with computed dates and source passages, from leases, mortgages, insurance policies and HOA documents.
@@ -931,7 +926,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [GlobaLex (NYU)](https://www.nyulawglobal.org/globalex/) - Comprehensive research guides and database listings for international, comparative, and foreign law.
 
 #### United States
-- [Vaquill AI](https://vaquill.ai) - Legal AI suite for US in-house counsel and GCs; research spans 8M+ federal and state court opinions plus USC and CFR with citation-verified answers, alongside contract review, drafting, and document comparison. *(Sponsor)*
+- [Vaquill AI](https://vaquill.ai) - Legal data lab for AI: US statutes, regulations and case law through an API and MCP server. *(Sponsor)*
 - [CourtListener](https://www.courtlistener.com) - Free open case law search with API access. 9M+ opinions.
 - [PACER](https://pacer.uscourts.gov) - Official US federal court docket and document system.
 - [Caselaw Access Project](https://case.law) - 6.9M US court decisions, 1600s-2020. Free bulk API.
@@ -997,7 +992,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [legal-tech-chat](https://github.com/tomasonjo-labs/legal-tech-chat) - **[Open Source]** Reference pipeline: CUAD extraction → Neo4j knowledge graph → LangGraph agent.
 
 ### Commercial AI Research Platforms
-- [Vaquill AI](https://vaquill.ai) - **[AI-Native]** Legal AI suite for US in-house counsel and GCs: contract review, compliance research, drafting, and document comparison, with agentic case-law and statute research, citation-verified answers, an MCP server, and a self-serve statutes API. *(Sponsor)*
+- [Vaquill AI](https://vaquill.ai) - **[AI-Native]** Legal data lab for AI: US statutes, regulations and case law through an API and MCP server. *(Sponsor)*
 - [Leya](https://leya.law) - **[AI-Native]** Agentic research and legal memo generation.
 - [Paxton AI](https://paxton.ai) - **[AI-Native]** Jurisdiction-aware AI legal answers.
 - [EvenUp](https://evenuplaw.com) - **[AI-Native]** Agentic demand letter generation and research for personal injury.
@@ -1024,8 +1019,7 @@ Software for generating, assembling, and reviewing legal documents.
 - [open-agreements](https://github.com/CommonAccord/Cmacc-Org) - **[Open Source]** CommonAccord: legal documents as structured, linkable data.
 - [adeu](https://github.com/dealfluence/adeu) - **[Open Source]** Agentic DOCX Redlining Engine for Word document Track Changes.
 - [deslop](https://github.com/fayerman-source/deslop) - **[Open Source]** Portable AI agent skill that rewrites legalese into plain English while preserving binding terms of art.
-- [Vaquill AI for Word](https://github.com/Vaquill-AI/vaquill-word-addin) - **[Open Source]** Microsoft Word task-pane add-in for contract review, grounded redlining as native tracked changes, drafting, and US legal research. A community build runs standalone on your own OpenAI or Anthropic key. Apache-2.0. *(Sponsor)*
-- [Vaquill for Google Docs](https://github.com/Vaquill-AI/vaquill-google-docs-addon) - **[Open Source]** Google Docs sidebar add-on (Svelte 5 + Apps Script) for contract review, clause drafting and rewrite, and grounded chat, with native tracked-change redlines. Apache-2.0. *(Sponsor)*
+- [Vaquill AI for Word](https://github.com/Vaquill-AI/vaquill-word-addin) - **[Open Source]** Microsoft Word add-in for contract review and redlining with tracked changes. Apache-2.0. *(Sponsor)*
 
 - [Spellbook](https://spellbook.legal) - **[AI-Native]** AI contract drafting and review assistant operating natively in Microsoft Word.
 - [Gavel Exec](https://www.gavel.io/exec) - **[AI-Native]** AI contract review and drafting add-in for Microsoft Word that redlines agreements as tracked changes against a team's playbooks and precedent.
@@ -1297,7 +1291,7 @@ Resources for evaluating AI and NLP systems on legal tasks.
 - [LRAGE](https://github.com/hoorangyee/LRAGE) - Framework for evaluating RAG pipelines specifically adapted for the legal domain.
 - [MLEB (source)](https://github.com/isaacus-dev/mleb) - Evaluation code for the multidomain MLEB leaderboard across 6 jurisdictions.
 - [prinzbench](https://github.com/prinz-ai/prinzbench) - Benchmark ranking LLMs on legal research and obscure-information retrieval.
-- [Open Legal-Answer Benchmark](https://github.com/Vaquill-AI/open-legal-answer-benchmark) - **[🇺🇸 US]** Reproducible benchmark of US legal-answer quality: a committed question set, a standard-library scorer, and deterministic metrics (must-include accuracy, citation-support rate) anyone can rerun. Data CC BY 4.0, code MIT. *(Sponsor)*
+- [Frontier Legal Benchmark](https://github.com/Vaquill-AI/frontier-legal-benchmark) - **[🇺🇸 US]** Two locked tests of how well models from OpenAI, Anthropic and Google know US law, graded by fixed rules against official sources. CC BY 4.0 data, MIT code. *(Sponsor)*
 
 ---
 
