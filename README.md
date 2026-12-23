@@ -1236,6 +1236,7 @@ Organizations and software actively using technology to advance access to justic
 - [HiiL (Hague Institute for Innovation of Law)](https://www.hiil.org/) - **[Nonprofit]** Justice Accelerator (110+ startups funded since 2011), Justice Innovation Labs, and people-centred justice research.
 - [Clarvia](https://github.com/clarvia-org/clarvia-graph) - **[Open Source]** Free, open-source bereavement compliance checklist for European families. Source-backed legal deadlines, multilingual, structured as a knowledge graph.
 - [Elder Fraud Toolkit](https://github.com/stepuplaw/elder-fraud-toolkit) - **[Open Source]** MIT credit-freeze letter generator covering all three US bureaus, including the power-of-attorney and guardianship route. Runs entirely in-browser with zero network calls.
+- [ProSeFiler](https://prosefiler.com) - **[🇺🇸 US]** Self-help for self-represented litigants in Texas courts, with a free deadline calculator that shows each counting step, a free citation checker and paid AI drafting of court papers. Web, iOS and Android.
 
 ## Foundational Research
 
