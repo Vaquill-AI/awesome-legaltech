@@ -1143,6 +1143,7 @@ Software for running a law practice and legal department operations - case manag
 - [Qualia](https://www.qualia.com/) - **[Established]** Leading cloud title/escrow/closing platform with Qualia Clear AI for title commitments and curative-task recommendations; >1M professionals.
 - [Doma](https://www.doma.com/) - **[Established]** Machine-learning title underwriting + instant fee balancing integrated with Chase, Wells Fargo, PennyMac; ~83% US residential coverage.
 - [Plexus](https://www.plexus.co) - **[Established]** Legal automation platform for in-house legal teams covering intake and triage, matter management, contract management and marketing compliance review (Australia).
+- [IOLTA3Way Local](https://tryouraitools.com/tools/iolta-trust-reconciler/) - **[🇺🇸 US]** Browser-based three-way IOLTA trust account reconciliation from bank and client ledger files, processed on your device. Free for up to 3 matters, with a paid license beyond that.
 
 ---
 
