@@ -1152,6 +1152,7 @@ Software designed for corporate legal departments to manage, audit, and analyze 
 - [Brightflag](https://brightflag.com) - **[AI-Native]** AI-powered invoice review and legal spend management.
 - [SimpleLegal](https://www.simplelegal.com) - **[Established]** Modern corporate legal operations software.
 - [CounselLink](https://www.lexisnexis.com/en-us/products/counsellink/default.page) - **[Established]** LexisNexis enterprise legal spend and matter management.
+- [LedesHook](https://ledeshook.dev) - Deterministic API and SFTP-to-JSON webhook parser, validator, and PII scanner for LEDES 1998B, 1998BI, and LEDES XML 2.0/2.1 legal e-billing files with UTBMS code checks.
 
 ---
 
