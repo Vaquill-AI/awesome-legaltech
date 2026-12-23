@@ -289,6 +289,7 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [Fonciq](https://mcp.fonciq.ca) - **[🇨🇦 Canada]** Remote MCP server (`https://mcp.fonciq.ca/v1/`) and API over Québec Land Registry (Registre foncier) data for real-estate and legal professionals. Independent, not government-affiliated.
 - [Black Flag Alert MCP](https://blackflagalert.com/developers) - **[🇬🇧 England & Wales]** Hosted Streamable HTTP MCP server and REST API querying Companies House filings, HMCTS County Court Judgments, High Court winding-up petitions, Gazette insolvency notices, charges and directors. Free 14-day trial API key.
 - [Elden](https://elden.com.br) - **[🇧🇷 Brazil]** Hosted remote MCP server (OAuth 2.1) over Brazilian court decisions and federal legislation from official sources, including STF, STJ, state and federal appeals courts and DJEN, with a free tier.
+- [DOT Verdict MCP](https://dotverdict.com/docs) - **[🇺🇸 US]** Read-only hosted MCP server for looking up FMCSA motor carrier records, OSHA establishment citations and USCG vessel documentation. Free tier with paid plans, also a REST API.
 
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
