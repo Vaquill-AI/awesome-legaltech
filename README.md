@@ -243,6 +243,7 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [Vaquill AI MCP](https://github.com/vaquill-AI/vaquill-mcp) - MCP server that connects Claude / Cursor / Windsurf / VS Code to 8M+ US federal and state court opinions plus the US Code and CFR. *(Sponsor)*
 - [AI Law Radar MCP](https://ailawradar.com/api) - MCP server that lets AI assistants (Claude, Cursor) query a live, primary-sourced register of AI-regulation obligations and deadlines across 13 jurisdictions; returns facts + official source URLs. Free; also a REST API + open data (CC BY 4.0).
 - [Ansvar Gateway](https://ansvar.eu) - **[🇪🇺 Europe]** Hosted MCP gateway (OAuth 2.1) connecting AI assistants (Claude, Copilot, ChatGPT) to European and US laws, regulations, and standards — 46 live jurisdictions with paragraph-level citations to the official publisher; returns an explicit error rather than an uncited answer when a source is unavailable. Includes compliance workflows (DPIA, NIS2/DORA/CRA gap analysis). Free tier.
+- [Revalidata](https://revalidata.com/agents) - Hosted MCP server (OAuth 2.1) that extracts deadlines, with computed dates and source passages, from leases, mortgages, insurance policies and HOA documents.
 - [CourtListener MCP (DefendTheDisabled)](https://github.com/DefendTheDisabled/courtlistener-mcp) - Connects AI agents to CourtListener with semantic search, hybrid search, and citation verification to mitigate hallucination.
 - [CourtListener MCP (Travis-Prall)](https://github.com/Travis-Prall/court-listener-mcp) - MCP Server for accessing CourtListener case data, court opinions, and eCFR federal regulations.
 - [CourtListener MCP (khizar-anjum)](https://github.com/khizar-anjum/courtlistener-mcp) - MCP server built for searching cases by natural language legal problems across 3,352 U.S. courts.
@@ -261,13 +262,17 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [MCP Taiwan Legal DB](https://github.com/lawchat-oss/mcp-taiwan-legal-db) - **[🇹🇼 Taiwan]** Taiwan Judicial Yuan judgments + national statute database via MCP.
 - [ayunis-legal-mcp](https://github.com/ayunis-core/ayunis-legal-mcp) - **[🇩🇪 Germany]** MCP server exposing German legal codes (Gesetze-im-Internet).
 - [kvasir](https://github.com/kvasir-legal/kvasir-mcp) - **[🇩🇪 🇦🇹 🇨🇭 🇪🇺 DACH/EU]** Hosted MCP server over German federal and state law (Bavaria, NRW, Saxony, Brandenburg, Bremen), Austrian, Swiss and EU law — case law and citation edges, checked daily.
+- [ZeroLog Public Records Observatory](https://records.zerolog.ch/) - **[🇨🇭 🇪🇺 CH/EU]** Hosted read-only Streamable HTTP MCP server (`records.zerolog.ch/mcp`, 12 tools, no auth) and REST API over Swiss and EU public procurement tenders, awards, legislation, parliamentary items, and official gazettes, with official source links and record versioning. Free.
 - [LibreJustice](https://github.com/librejustice/librejustice) - **[🇫🇷 France]** Remote MCP server (OAuth 2.1) over French case law and French legal texts as they stood on any past date, plus CJEU and ECHR case law; also available as a web UI and REST API. Apache-2.0.
 - [Pasal MCP](https://github.com/ilhamfp/pasal) - **[🇮🇩 Indonesia]** MCP + REST + web app giving AI grounded access to 40k+ Indonesian regulations.
 - [auslaw-mcp](https://github.com/russellbrenner/auslaw-mcp) - **[🇦🇺 🇳🇿 AU/NZ]** MCP server searching AustLII case law and legislation with OCR for scanned PDFs.
 - [law-scrapper-mcp](https://github.com/numikel/law-scrapper-mcp) - **[🇵🇱 Poland]** MCP server for Polish legal acts via the Sejm API.
 - [SAOS MCP](https://github.com/matematicsolutions/mcp-saos) - **[🇵🇱 Poland]** MCP server for Polish common and Supreme Court case law via the SAOS API, with verifiable citations. [Related connectors from the same maintainer](https://github.com/matematicsolutions) cover Polish administrative courts (NSA/CBOSA), procurement rulings (KIO), the company register (KRS), and tax interpretations (EUREKA). MIT.
+- [Merit MCP](https://merit.legal/en/mcp) - **[🇺🇦 Ukraine]** Remote MCP server (OAuth) over Ukrainian legislation as it stood on any date, Supreme Court case law and legal positions, court hearings, the company register (EDR), registers of advocates and notaries, and EU, US, UK and UN sanctions lists; each answer cites the source and its date.
+- [Mitralex MCP](https://www.mitralex.com/en/mcp/) - **[🇺🇦 Ukraine]** Remote MCP server (OAuth) over Ukrainian legislation as of a given date, 138M+ court decisions, Supreme Court legal positions, tax authority rulings, the company register and construction standards, with a source reference in every result; paid, 7-day trial.
 - [Emilie](https://github.com/veronica-builds/emilie) - **[🇨🇭 Switzerland]** Swiss sovereign legal AI; Mike fork extended with MCP client and local Apertus model support.
 - [OpenCaseLaw](https://opencaselaw.ch) - **[🇨🇭 Switzerland]** MCP endpoint (mcp.opencaselaw.ch, no account or API key) for ~991K published Swiss court decisions and 21K+ federal and cantonal laws in German, French, and Italian; decision data is CC0.
+- [Clino MCP](https://clino.ch/en/mcp) - **[🇨🇭 Switzerland]** Hosted, read-only MCP endpoint for Swiss household employment rules (minimum wages, social-insurance contributions, registration deadlines) across all 26 cantons, with an official source for each figure.
 - [Mahender22/legal-mcp](https://github.com/Mahender22/legal-mcp) - **[🇺🇸 US]** 18 MCP tools across CourtListener case law (4M+ opinions, 400+ US courts), PACER federal filings, and Clio practice-management.
 - [Moonlit Legal Research MCP](https://www.moonlit.ai/docs/mcp/connect) - **[🇪🇺 EU]** Remote MCP server over European legislation, case law and regulatory material from official sources, with article-level reference search and the source URL on every result; OAuth sign-in, free tier of 100 calls per month.
 - [EUR-Lex SPARQL MCP](https://github.com/matematicsolutions/mcp-eu-sparql) - **[🇪🇺 EU]** MCP server querying the EU Publications Office SPARQL endpoint (EUR-Lex / Cellar) live: EU legislation plus 57k+ CJEU rulings, with CELEX and ECLI identifiers on every citation. MIT.
@@ -276,12 +281,15 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [disclosedby](https://disclosedby.com) - **[🇪🇺 EU]** Hosted MCP server over a dated record of the subprocessor lists software companies publish under GDPR art. 28, with source URLs and read dates for each answer.
 - [mcp-server-legifrance](https://github.com/pylegifrance/mcp-server-legifrance) - **[🇫🇷 France]** MCP that wraps the official Légifrance/PISTE API for searching French statutes, codes, and judicial jurisprudence.
 - [droit-francais-mcp](https://github.com/jmtanguy/droit-francais-mcp) - **[🇫🇷 France]** Unified MCP over Légifrance (legislation/codes/decrees) plus JudiLibre (case law) with PISTE-auth.
+- [Folio](https://folio.ordalie.com) - **[🇫🇷 France]** Hosted, read-only MCP server over French company registers (Sirene, RNE, BODACC) for directors, filings, accounts, insolvency notices and ownership links, with name checks against sanctions lists. Coverage of other countries varies; no account needed.
 - [SEC EDGAR MCP](https://github.com/stefanoamorelli/sec-edgar-mcp) - **[🇺🇸 US]** MCP for SEC EDGAR filings, financial statements, and insider-trading data — useful for securities and corporate-disclosure workflows.
 - [FilingFirehose MCP](https://filingfirehose.com) - **[🇺🇸 US]** MCP + REST API over SEC EDGAR filings (8-K, 10-K, 10-Q, S-3) with red-flag risk scoring on top — going-concern, restatement, cyber (Item 1.05), officer departure, dilution. Companion open-source classifier at [buried-events-parser](https://github.com/jaablon/buried-events-parser) (MIT). Useful for continuous disclosure monitoring in M&A due diligence and securities-litigation workflows.
 - [mcp-cerebra-legal-server](https://github.com/yoda-digital/mcp-cerebra-legal-server) - MCP providing structured legal-reasoning tools (`legal_think`, follow-up, completion) with domain templates for contract, consumer-protection, and French procurement analysis.
 - [Sound Suite](https://github.com/alperu/soundsuite) - **[Self-Hosted]** Local-first legal document intelligence platform exposing 14 MCP tools (semantic and keyword/hybrid search, OCR, exhibit image retrieval, and case-knowledge queries); watches case-file directories and indexes PDFs into a local vector store, running entirely on-premises with no external API calls. Source-available under the Polyform Noncommercial license.
 - [Lebanese Legislation MCP](https://lebaneselegislation.com/ai/) - **[🇱🇧 Lebanon]** Free remote MCP server (no key) for Lebanese laws, articles, court rulings and Official Gazette issues, verbatim in Arabic and French, with amendment links; texts from the Lebanese University's legal informatics centre. Also a [dataset](https://huggingface.co/datasets/taktekhq/lebanese-legislation).
 - [Dike](https://dike.it.com) - **[🇸🇦 🇦🇪 🇪🇬 MENA]** MCP server for Saudi, UAE and Egyptian primary law with hybrid search, statutory reasoning, and citation resolution across 1.4M+ documents; requires a free API key.
+- [DMD Costs](https://www.dmdcosts.co.uk/legal-costs-help) - **[🇬🇧 England & Wales]** Free remote MCP server (Streamable HTTP, no key) with 39 read-only legal costs tools for civil claims: CPR deadlines, detailed assessment, Part 36, court fees, interest and fixed costs, each answer citing the rule it applies.
+- [Fonciq](https://mcp.fonciq.ca) - **[🇨🇦 Canada]** Remote MCP server (`https://mcp.fonciq.ca/v1/`) and API over Québec Land Registry (Registre foncier) data for real-estate and legal professionals. Independent, not government-affiliated.
 
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
@@ -996,6 +1004,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [Lexlegis.AI](https://lexlegis.ai) - **[AI-Native]** Indian legal research LLM trained on 10M+ documents.
 - [HAQQ Legal AI](https://haqq.ai) - **[AI-Native]** Bilingual Arabic/English legal research, contract review, and case law search for MENA jurisdictions (Lebanon, GCC, Egypt).
 - [Blue J](https://bluej.com) - **[AI-Native]** AI-powered answers to complex US/Canada/UK tax questions.
+- [Turklex](https://turklex.ai) - **[AI-Native]** Turkish legal research, drafting and case management: answers cite Turkish legislation and high-court decisions with citation and text, and the assistant works on case files imported from UYAP. Also available as an MCP server for Claude and ChatGPT.
 - [Bloomberg Law](https://pro.bloomberglaw.com) - **[Established]** Major US legal research platform with AI brief analysis and real-time legislative monitoring.
 - [vLex / Vincent AI](https://vlex.com) - **[Established]** Global coverage (1B+ documents, 17 countries) with cross-jurisdictional AI comparison.
 - [Casetext / CoCounsel Core](https://casetext.com) - **[Established]** GPT-4 powered research memo generation and CARA AI brief analysis.
@@ -1018,6 +1027,7 @@ Software for generating, assembling, and reviewing legal documents.
 - [Vaquill for Google Docs](https://github.com/Vaquill-AI/vaquill-google-docs-addon) - **[Open Source]** Google Docs sidebar add-on (Svelte 5 + Apps Script) for contract review, clause drafting and rewrite, and grounded chat, with native tracked-change redlines. Apache-2.0. *(Sponsor)*
 
 - [Spellbook](https://spellbook.legal) - **[AI-Native]** AI contract drafting and review assistant operating natively in Microsoft Word.
+- [Gavel Exec](https://www.gavel.io/exec) - **[AI-Native]** AI contract review and drafting add-in for Microsoft Word that redlines agreements as tracked changes against a team's playbooks and precedent.
 - [Clearbrief](https://clearbrief.com) - **[AI-Native]** AI-powered factual verification and drafting assistance in briefs.
 - [HotDocs](https://www.hotdocs.com) - **[Established]** Long-established document assembly software for law firms.
 - [ContractExpress](https://www.thomsonreuters.com) - **[Established]** Thomson Reuters' document automation platform.
@@ -1027,6 +1037,7 @@ Software for generating, assembling, and reviewing legal documents.
 - [Gavel (formerly Documate)](https://www.gavel.io/) - **[Established]** No-code document automation + online legal product builder used to ship apps in estate planning, family law, real estate, probate, and immigration.
 - [Renamer.ai](https://renamer.ai) - **[AI-Native]** OCR-based file renaming for legal, contract, and HR documents - reads each file's contents and writes a descriptive, content-aware filename in place of scans and generic names.
 - [SquarePact](https://squarepact.com) - **[AI-Native]** Microsoft Word add-in for contract drafting and review in public procurement that detects and fixes formatting drift, broken cross-references and inconsistent defined terms; can run on the user's own agent or API keys.
+- [ExhibitPrep](https://www.exhibitprep.app) - **[🇺🇸 US]** Browser tool that puts exhibit labels on PDF and image files for US court filings, numbers the set in order, and can merge it into one PDF with a table of contents, Bates numbers and an exhibit list. Files are processed in the browser instead of being uploaded.
 
 ---
 
@@ -1096,6 +1107,9 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled e-discovery with OCR and metadata extraction.
 - [FreeEed](https://freeeed.org) - **[Open Source]** AI-enabled cross-platform e-discovery platform with text extraction, metadata processing, and OCR.
 - [ProofSnap](https://getproofsnap.com) - Browser extension for capturing web pages, chats, and screen recordings as signed evidence packages with per-file SHA-256 hashes, OpenTimestamps anchoring, and EU qualified timestamps; packages can be verified offline without the vendor.
+- [KeptPDF](https://keptpdf.com) - PDF redaction and Bates numbering that run in the browser, so files are not uploaded; detected text is removed from the file, each redaction exports a SHA-256 certificate, and a licensed command-line version handles batch production.
+- [PageWitness](https://sentinelforensic.app) - Israeli service that captures public web pages and social media posts in an isolated browser as evidence packs (WARC, screenshot, PDF and media with SHA-256 hashes, an Ed25519 signature and two RFC 3161 timestamps) that can be verified offline with an open-source verifier; reports in Hebrew and English.
+- [Textimony](https://textimony.io) - Imports exported message threads (iPhone Messages, Android SMS backups, WhatsApp chat exports, email) into a review workspace where each flagged message, timeline entry and answer links back to the original message and analysis run; exports the full thread as a PDF.
 
 ---
 
@@ -1128,6 +1142,7 @@ Software for running a law practice and legal department operations - case manag
 - [Omni Bridgeway](https://omnibridgeway.com/) - **[Established]** Global dispute-finance firm with ~A$3.5B cumulative capital across 11 funds, ASX-listed since 2001.
 - [Qualia](https://www.qualia.com/) - **[Established]** Leading cloud title/escrow/closing platform with Qualia Clear AI for title commitments and curative-task recommendations; >1M professionals.
 - [Doma](https://www.doma.com/) - **[Established]** Machine-learning title underwriting + instant fee balancing integrated with Chase, Wells Fargo, PennyMac; ~83% US residential coverage.
+- [Plexus](https://www.plexus.co) - **[Established]** Legal automation platform for in-house legal teams covering intake and triage, matter management, contract management and marketing compliance review (Australia).
 
 ---
 
@@ -1138,6 +1153,7 @@ Software designed for corporate legal departments to manage, audit, and analyze 
 - [Brightflag](https://brightflag.com) - **[AI-Native]** AI-powered invoice review and legal spend management.
 - [SimpleLegal](https://www.simplelegal.com) - **[Established]** Modern corporate legal operations software.
 - [CounselLink](https://www.lexisnexis.com/en-us/products/counsellink/default.page) - **[Established]** LexisNexis enterprise legal spend and matter management.
+- [LedesHook](https://ledeshook.dev) - Deterministic API and SFTP-to-JSON webhook parser, validator, and PII scanner for LEDES 1998B, 1998BI, and LEDES XML 2.0/2.1 legal e-billing files with UTBMS code checks.
 
 ---
 
@@ -1161,6 +1177,8 @@ Platforms delivering direct-to-consumer automated legal services, documents, and
 - [Aricase](https://aricase.ai) - **[AI-Native]** 🇬🇧 Employment-tribunal case-builder (England & Wales): guidance, document drafting and next steps, with a human quality check.
 - [CaseValue.law](https://casevalue.law) - **[AI-Native]** Free settlement-value estimator for 16 injury and employment claim types across all 50 states; its Lowball Detector reads an insurance settlement offer letter and compares the offer to the estimate.
 - [CheckLoyer](https://checkloyer.fr) - **[🇫🇷 France]** Free automated check of a French residential rent against the statutory rent cap (loi ELAN, art. 140) where the cap applies; operated by a law firm, with paid lawyer follow-up available.
+- [Fairpakt](https://app.fairpakt.pro/en) - **[🇪🇸 Spain · 🇵🇱 Poland · 🇪🇪 Estonia]** Checks residential rental and employment contracts against mandatory Spanish, Polish and Estonian law, listing each conflicting clause with the statute article, an official link and alternative wording; German contracts get general information only. Paid per check; not a law firm.
+- [Prosei AI](https://www.prosei.ai) - **[AI-Native]** Case workspace for self-represented litigants that analyzes court papers, drafts filings with citations, looks up statutes and court rules, and tracks deadlines across case types (US, Canada, UK, Australia, Ireland, India, New Zealand, South Africa).
 
 ---
 
@@ -1180,7 +1198,6 @@ Tools for regulatory compliance, policy management, financial crime detection, a
 - [Climate Case Chart](https://www.climatecasechart.com/) - **[Open / Academic]** Sabin Center + Arnold & Porter database of 2,600+ US and global climate-change cases across 54 jurisdictions, updated monthly.
 - [Persefoni](https://www.persefoni.com/) - **[AI-Native]** "ERP of carbon" climate-accounting platform supporting CSRD, SEC climate rule, TCFD, and CDP disclosures for enterprises and financial institutions.
 - [TrustYourWebsite](https://trustyourwebsite.com) - **[🇪🇺 EU]** Automated website-level compliance scanner (GDPR, cookie consent, accessibility, legal pages) for EU and UK small businesses; free scan returns a risk score and issue counts.
-- [Arqam360 Website Scan](https://arqam360.com/scan) - **[🇸🇦 Saudi Arabia / 🇦🇪 UAE]** Free website scanner that reports trackers and cookies loaded before consent and consent-banner presence against Saudi Arabia's PDPL and the UAE's Federal Decree-Law 45/2021.
 - [MiCAR Whitepaper Linter](https://github.com/sebastianfoerste/micar-whitepaper-linter) - **[🇪🇺 EU]** Deterministic linter for crypto-asset white papers under MiCAR (EU) 2023/1114: 35 rules mapped to Annex I-III with pinpoint citations, a CI action, and a browser playground.
 - [EU AI Act Check](https://i6eal.de/eu-ai-act-check/) - **[🇩🇪 DE]** Free, German-language in-browser self-check that classifies an AI system into the EU AI Act risk classes (prohibited, high-risk, limited, minimal) and lists the resulting obligations; no signup, not legal advice.
 - [EU AI Regulation Decoded](https://euaird.vercel.app/) - **[Open / Academic]** Free practitioner reference mapping EU AI Act obligations to the specific evidence an auditor expects — by role, risk tier, and deadline — with a browser-based audit-readiness checklist and a CC BY 4.0 machine-readable [obligation-to-evidence dataset](https://github.com/Kroniquedubaboo/eu-ai-act-obligation-evidence-dataset); not legal advice.
