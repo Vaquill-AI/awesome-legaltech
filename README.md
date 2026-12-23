@@ -288,6 +288,7 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [DMD Costs](https://www.dmdcosts.co.uk/legal-costs-help) - **[🇬🇧 England & Wales]** Free remote MCP server (Streamable HTTP, no key) with 39 read-only legal costs tools for civil claims: CPR deadlines, detailed assessment, Part 36, court fees, interest and fixed costs, each answer citing the rule it applies.
 - [Fonciq](https://mcp.fonciq.ca) - **[🇨🇦 Canada]** Remote MCP server (`https://mcp.fonciq.ca/v1/`) and API over Québec Land Registry (Registre foncier) data for real-estate and legal professionals. Independent, not government-affiliated.
 - [Black Flag Alert MCP](https://blackflagalert.com/developers) - **[🇬🇧 England & Wales]** Hosted Streamable HTTP MCP server and REST API querying Companies House filings, HMCTS County Court Judgments, High Court winding-up petitions, Gazette insolvency notices, charges and directors. Free 14-day trial API key.
+- [Elden](https://elden.com.br) - **[🇧🇷 Brazil]** Hosted remote MCP server (OAuth 2.1) over Brazilian court decisions and federal legislation from official sources, including STF, STJ, state and federal appeals courts and DJEN, with a free tier.
 
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
