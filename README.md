@@ -1004,6 +1004,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [HAQQ Legal AI](https://haqq.ai) - **[AI-Native]** Bilingual Arabic/English legal research, contract review, and case law search for MENA jurisdictions (Lebanon, GCC, Egypt).
 - [Blue J](https://bluej.com) - **[AI-Native]** AI-powered answers to complex US/Canada/UK tax questions.
 - [Turklex](https://turklex.ai) - **[AI-Native]** Turkish legal research, drafting and case management: answers cite Turkish legislation and high-court decisions with citation and text, and the assistant works on case files imported from UYAP. Also available as an MCP server for Claude and ChatGPT.
+- [Courts & Cases](https://courtsandcases.com) - **[AI-Native]** Indian legal research with free search of Supreme Court judgments, statute section pages listing citing judgments and an old to new criminal code crosswalk. AI drafting is paid beyond a daily allowance.
 - [Bloomberg Law](https://pro.bloomberglaw.com) - **[Established]** Major US legal research platform with AI brief analysis and real-time legislative monitoring.
 - [vLex / Vincent AI](https://vlex.com) - **[Established]** Global coverage (1B+ documents, 17 countries) with cross-jurisdictional AI comparison.
 - [Casetext / CoCounsel Core](https://casetext.com) - **[Established]** GPT-4 powered research memo generation and CARA AI brief analysis.
