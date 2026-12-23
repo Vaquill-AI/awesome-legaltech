@@ -1186,6 +1186,7 @@ Tools for regulatory compliance, policy management, financial crime detection, a
 - [Vanta](https://vanta.com) - **[Established]** Compliance automation with 375+ integrations and AI vendor risk assessment.
 - [ComplyAdvantage](https://complyadvantage.com) - **[AI-Native]** AI-driven AML and financial crime detection.
 - [Corlytics / Clausematch](https://www.corlytics.com) - **[Established]** RegTech for regulatory change management and compliance policy.
+- [Normify](https://normify.me/) - **[🇩🇪 Germany]** Compliance register and change monitoring for laws and technical standards, covering the EU, Germany, Austria, Switzerland and France, with an [API](https://github.com/Normify-me/legal-update-api).
 - [Certa](https://www.getcerta.com) - **[Established]** Third-party risk management and vendor onboarding automation.
 - [OneTrust](https://www.onetrust.com) - **[Established]** Privacy, GRC, and ethics management platform with AI-powered workflows.
 - [NAVEX](https://www.navex.com) - **[Established]** Integrated risk and compliance management.
