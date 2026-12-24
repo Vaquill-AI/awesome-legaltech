@@ -1113,6 +1113,7 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [Textimony](https://textimony.io) - Imports exported message threads (iPhone Messages, Android SMS backups, WhatsApp chat exports, email) into a review workspace where each flagged message, timeline entry and answer links back to the original message and analysis run; exports the full thread as a PDF.
 
 ---
+- [Office & PDF Local Fidelity Benchmark](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - **[Open Source]** MIT-licensed 25-fixture benchmark and zero-upload browser checker (`https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/`) for detecting incomplete black-box PDF redaction text leaks, hidden layers, incremental `%%EOF` updates, and residual Info/XMP metadata before discovery production or court filing.
 
 ## Practice Management & Legal Ops
 
