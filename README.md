@@ -294,6 +294,8 @@ Domain-specific encoder models for legal text similarity, classification, and re
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
 ---
+- **[Tenderline.uk](https://tenderline.uk/ai-assistant)** - Hosted read-only Streamable HTTP MCP server (`https://mcp.tenderline.uk/mcp`, OAuth 2.1, Official Registry `uk.tenderline/supplier-mcp`) for UK public procurement law and notice intelligence (Procurement Act 2023 / Find a Tender & Contracts Finder): search live notices, inspect lot-level awards, profile contracting authorities and winning suppliers, and look up CPV codes (Open: 25 req/day; Pro: 3,000 req/day; MIT skills at [vividanalyticsuk/tenderline-ai-integrations](https://github.com/vividanalyticsuk/tenderline-ai-integrations)).
+
 ## Agent Skills
 
 [Agent skills](https://www.anthropic.com/news/skills) — portable instruction sets that load into AI coding agents (Claude Code, Cursor, Codex, and other agentic IDEs) to give them domain expertise for legal work.
