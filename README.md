@@ -1111,6 +1111,7 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [KeptPDF](https://keptpdf.com) - PDF redaction and Bates numbering that run in the browser, so files are not uploaded; detected text is removed from the file, each redaction exports a SHA-256 certificate, and a licensed command-line version handles batch production.
 - [PageWitness](https://sentinelforensic.app) - Israeli service that captures public web pages and social media posts in an isolated browser as evidence packs (WARC, screenshot, PDF and media with SHA-256 hashes, an Ed25519 signature and two RFC 3161 timestamps) that can be verified offline with an open-source verifier; reports in Hebrew and English.
 - [Textimony](https://textimony.io) - Imports exported message threads (iPhone Messages, Android SMS backups, WhatsApp chat exports, email) into a review workspace where each flagged message, timeline entry and answer links back to the original message and analysis run; exports the full thread as a PDF.
+- [Fileverity](https://fileverity.com/en/ai-document-detector) - Checks PDFs, office files and scanned documents for signs of forgery or alteration (recoverable PDF revisions, hidden content, signatures, edited or AI-generated images, AI-written text) and ties each finding to its page or area. Reports carry the file's SHA-256 hash and an RFC 3161 timestamp and can be verified on a public page.
 
 ---
 
