@@ -291,6 +291,8 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [Elden](https://elden.com.br) - **[🇧🇷 Brazil]** Hosted remote MCP server (OAuth 2.1) over Brazilian court decisions and federal legislation from official sources, including STF, STJ, state and federal appeals courts and DJEN, with a free tier.
 - [DOT Verdict MCP](https://dotverdict.com/docs) - **[🇺🇸 US]** Read-only hosted MCP server for looking up FMCSA motor carrier records, OSHA establishment citations and USCG vessel documentation. Free tier with paid plans, also a REST API.
 
+- [Frontier MCP](https://frontierresearch.co/assistants) - **[🇺🇸 US]** Hosted, keyless Streamable HTTP MCP server (`https://frontierresearch.co/api/mcp`) for US immigration evidence (EB-1A, O-1A, EB-2 NIW) and scholarly impact: separates independent citations from self and past co-author citations via OpenAlex, verifies ORCID peer-review journal selectivity, quotes the USCIS Policy Manual verbatim, and serves CC BY 4.0 field citation benchmarks.
+
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
 ---
