@@ -264,6 +264,7 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [auslaw-mcp](https://github.com/russellbrenner/auslaw-mcp) - **[🇦🇺 🇳🇿 AU/NZ]** MCP server searching AustLII case law and legislation with OCR for scanned PDFs.
 - [law-scrapper-mcp](https://github.com/numikel/law-scrapper-mcp) - **[🇵🇱 Poland]** MCP server for Polish legal acts via the Sejm API.
 - [SAOS MCP](https://github.com/matematicsolutions/mcp-saos) - **[🇵🇱 Poland]** MCP server for Polish common and Supreme Court case law via the SAOS API, with verifiable citations. [Related connectors from the same maintainer](https://github.com/matematicsolutions) cover Polish administrative courts (NSA/CBOSA), procurement rulings (KIO), the company register (KRS), and tax interpretations (EUREKA). MIT.
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free public remote MCP server (`https://iptorch.com/mcp/open`, no API key required) connecting AI assistants (Claude, Cursor, Windsurf) to US (1976+) and EP (1978+) mechanical patent prior-art search, full-text inspection, and patent family lookups.
 - [Merit MCP](https://merit.legal/en/mcp) - **[🇺🇦 Ukraine]** Remote MCP server (OAuth) over Ukrainian legislation as it stood on any date, Supreme Court case law and legal positions, court hearings, the company register (EDR), registers of advocates and notaries, and EU, US, UK and UN sanctions lists; each answer cites the source and its date.
 - [Mitralex MCP](https://www.mitralex.com/en/mcp/) - **[🇺🇦 Ukraine]** Remote MCP server (OAuth) over Ukrainian legislation as of a given date, 138M+ court decisions, Supreme Court legal positions, tax authority rulings, the company register and construction standards, with a source reference in every result; paid, 7-day trial.
 - [Emilie](https://github.com/veronica-builds/emilie) - **[🇨🇭 Switzerland]** Swiss sovereign legal AI; Mike fork extended with MCP client and local Apertus model support.
@@ -1054,6 +1055,7 @@ Platforms for patent searching, analytics, and intellectual property portfolio m
 - [Patlytics](https://patlytics.ai/) - **[AI-Native]** AI patent intelligence engine for drafting, infringement detection, and invalidity analysis serving AmLaw 100 and Fortune 500; $14M Series A (Feb 2025).
 - [Brandmity](https://www.brandmity.com) - **[AI-Native]** Trademark clearance that searches USPTO records for a name, lists conflicting marks with a risk rating and offers paid monitoring for new filings. Search is free.
 - [PatentGrow](https://patentgrow.meloza.app) - **[AI-Native]** Desktop app that drafts invention disclosures, claims and diagrams from engineering repositories for CNIPA and USPTO, and can run offline with a local Ollama model.
+- [IPtorch](https://iptorch.com/) - **[AI-Native]** Mechanical patent prior-art search and element-by-element claim-chart platform covering US (1976+) and EP (1978+) full text, with pay-per-run pricing ($0.60-$22 per chart), a $30 no-card starter credit, and a published [61-case PTAB IPR benchmark](https://iptorch.com/mechanical-ipr-benchmark).
 
 ---
 
