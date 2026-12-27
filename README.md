@@ -939,6 +939,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [OpenStates](https://openstates.org) - Open-source platform tracking US state legislation in real time.
 - [AI Laws by State](https://www.ailawsbystate.com) - Free 50-state tracker for U.S. artificial intelligence legislation, sourced from primary state legislature feeds. Covers bill status, effective dates, penalty structures, and topic categorization (deepfakes, hiring, healthcare AI, disclosure, bias audits).
 - [Google Scholar Case Law](https://scholar.google.com) - Free US federal and state court opinions.
+- [US Constitution Pro](https://apps.apple.com/us/app/us-constitution-pro/id6753333956) - Offline iPhone reader for the US Constitution that finds clauses by name or citation and links notes to the original text.
 
 #### United Kingdom
 - [BAILII](https://www.bailii.org) - Free access to British and Irish primary legal materials.
