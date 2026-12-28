@@ -939,6 +939,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [OpenStates](https://openstates.org) - Open-source platform tracking US state legislation in real time.
 - [AI Laws by State](https://www.ailawsbystate.com) - Free 50-state tracker for U.S. artificial intelligence legislation, sourced from primary state legislature feeds. Covers bill status, effective dates, penalty structures, and topic categorization (deepfakes, hiring, healthcare AI, disclosure, bias audits).
 - [Google Scholar Case Law](https://scholar.google.com) - Free US federal and state court opinions.
+- [VerifyCites](https://verifycites.com) - Free legal citation checker: verifies cited cases exist (catches fabricated/AI-generated citations), BIA precedent decisions volumes 1-30 full-text search, and California SB 574 AI-citation compliance checks.
 
 #### United Kingdom
 - [BAILII](https://www.bailii.org) - Free access to British and Irish primary legal materials.
