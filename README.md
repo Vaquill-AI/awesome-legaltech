@@ -1317,6 +1317,7 @@ Structured vocabularies, ontologies, and knowledge graphs for representing legal
 - [ELI Ontology](https://data.europa.eu/eli/ontology) - European Legislation Identifier vocabulary for national/EU legislation metadata, built on FRBR; v1.5 + ELI Impact Ontology v1.0 (2024).
 - [LRMoo](https://www.iflastandards.info/lrm) - IFLA Library Reference Model (object-oriented); 2024-25 successor to FRBRoo increasingly used for diachronic legal-norm modeling and graph-RAG over legislation.
 - [Liquid Legal Institute — Legal Ontologies Registry](https://github.com/Liquid-Legal-Institute/Legal-Ontologies) - Curated, actively-maintained index of legal ontologies, schemas, and vocabularies (CC-BY-4.0).
+- [Lean Law Map](https://github.com/lszoszk/lean-law-map) - Open dataset and map of over 300 projects that formalize law or legal reasoning in Lean 4, with their jurisdiction, licence, approach and replication status. CC BY 4.0.
 
 ---
 
