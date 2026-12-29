@@ -290,6 +290,7 @@ Domain-specific encoder models for legal text similarity, classification, and re
 - [Black Flag Alert MCP](https://blackflagalert.com/developers) - **[🇬🇧 England & Wales]** Hosted Streamable HTTP MCP server and REST API querying Companies House filings, HMCTS County Court Judgments, High Court winding-up petitions, Gazette insolvency notices, charges and directors. Free 14-day trial API key.
 - [Elden](https://elden.com.br) - **[🇧🇷 Brazil]** Hosted remote MCP server (OAuth 2.1) over Brazilian court decisions and federal legislation from official sources, including STF, STJ, state and federal appeals courts and DJEN, with a free tier.
 - [DOT Verdict MCP](https://dotverdict.com/docs) - **[🇺🇸 US]** Read-only hosted MCP server for looking up FMCSA motor carrier records, OSHA establishment citations and USCG vessel documentation. Free tier with paid plans, also a REST API.
+- [KontragentPro MCP](https://kontragentpro.ru/mcp) - **[🇷🇺 Russia]** Hosted, read-only Streamable HTTP MCP server over Russian company registers for counterparty due diligence: registration status, financial statements, insolvency and enforcement proceedings, state contracts and sanctions lists, with the source named for each block. Five of nine tools need no key; a free key opens the rest.
 
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
