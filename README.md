@@ -1111,6 +1111,7 @@ Platforms for collecting, processing, reviewing, and producing electronically st
 - [KeptPDF](https://keptpdf.com) - PDF redaction and Bates numbering that run in the browser, so files are not uploaded; detected text is removed from the file, each redaction exports a SHA-256 certificate, and a licensed command-line version handles batch production.
 - [PageWitness](https://sentinelforensic.app) - Israeli service that captures public web pages and social media posts in an isolated browser as evidence packs (WARC, screenshot, PDF and media with SHA-256 hashes, an Ed25519 signature and two RFC 3161 timestamps) that can be verified offline with an open-source verifier; reports in Hebrew and English.
 - [Textimony](https://textimony.io) - Imports exported message threads (iPhone Messages, Android SMS backups, WhatsApp chat exports, email) into a review workspace where each flagged message, timeline entry and answer links back to the original message and analysis run; exports the full thread as a PDF.
+- [Deposition to MD](https://depositiontomd.com) - Browser tool for litigation paralegals and attorneys that splits 4-up condensed deposition PDFs into printed page:line order and drafts citation-locked Word (.docx) and 4-sheet Excel (.xlsx) summaries; five deterministic backing checks withhold sentences with unverified numbers, names, or line overlap, and plain-text transcripts (.txt, .ptx, .ascii) process locally without upload.
 
 ---
 
