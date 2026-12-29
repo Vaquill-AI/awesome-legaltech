@@ -1181,6 +1181,7 @@ Platforms delivering direct-to-consumer automated legal services, documents, and
 - [CheckLoyer](https://checkloyer.fr) - **[🇫🇷 France]** Free automated check of a French residential rent against the statutory rent cap (loi ELAN, art. 140) where the cap applies; operated by a law firm, with paid lawyer follow-up available.
 - [Fairpakt](https://app.fairpakt.pro/en) - **[🇪🇸 Spain · 🇵🇱 Poland · 🇪🇪 Estonia]** Checks residential rental and employment contracts against mandatory Spanish, Polish and Estonian law, listing each conflicting clause with the statute article, an official link and alternative wording; German contracts get general information only. Paid per check; not a law firm.
 - [Prosei AI](https://www.prosei.ai) - **[AI-Native]** Case workspace for self-represented litigants that analyzes court papers, drafts filings with citations, looks up statutes and court rules, and tracks deadlines across case types (US, Canada, UK, Australia, Ireland, India, New Zealand, South Africa).
+- [Custody Year](https://custodyyear.com) - **[🇺🇸 US]** Free custody schedule builder, overnight calculator, and printable 2027 calendar encoding statutory holiday rules for TX, UT, IN, OK, SD, and Franklin County (OH), plus an open CC0 holiday dataset on GitHub and optional paid calendar subscription pass; not a law firm.
 
 ---
 
