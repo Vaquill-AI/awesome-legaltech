@@ -939,6 +939,7 @@ Direct links to canonical government legal-data sources for jurisdictions where 
 - [OpenStates](https://openstates.org) - Open-source platform tracking US state legislation in real time.
 - [AI Laws by State](https://www.ailawsbystate.com) - Free 50-state tracker for U.S. artificial intelligence legislation, sourced from primary state legislature feeds. Covers bill status, effective dates, penalty structures, and topic categorization (deepfakes, hiring, healthcare AI, disclosure, bias audits).
 - [Google Scholar Case Law](https://scholar.google.com) - Free US federal and state court opinions.
+- [CourtEquity](https://courtequity.com/) - Search US county sheriff sale notices by address, county or state and view scheduled auction dates.
 
 #### United Kingdom
 - [BAILII](https://www.bailii.org) - Free access to British and Irish primary legal materials.
