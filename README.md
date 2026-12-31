@@ -1347,6 +1347,7 @@ Platforms that index, curate, review, or list legal technology products — usef
 - [Capterra - Legal Software](https://www.capterra.com/legal-software/) - **[Global]** - Software comparison platform ranking legal tools by user ratings and popularity.
 - [GetApp - Legal Software](https://www.getapp.com/legal-compliance-software/) - **[Global]** - Software marketplace with verified reviews, comparisons, and feature filters for legal tools.
 - [Software Advice - Legal](https://www.softwareadvice.com/legal/) - **[Global]** - Platform helping law firms choose software through comparisons and analyst recommendations.
+- [AIreceptionists.cc (Law Firm Intake & Answering Comparison)](https://aireceptionists.cc/legal-answering-service) - **[Global]** - Independent rate-sheet comparison and open CC BY 4.0 dataset covering 380+ AI receptionists and live legal answering services, with Clio/MyCase integration tracking, bilingual intake, and 300-call bill math.
 - [ISAIL (Indian Society of AI and Law)](https://isail.in) - **[Policy + Standards]** - Indian not-for-profit focused on AI policy, standards, and governance. Administers the AiStandard.io Alliance.
 - [Bar and Bench](https://www.barandbench.com) - **[Media]** - Indian legal news publication with coverage of court tech, legaltech, and legal AI developments.
 - [LawTech UK](https://lawtech.uk) - **[Directory + Community]** - UK government-backed initiative with an ecosystem map and resources for the UK lawtech sector.
