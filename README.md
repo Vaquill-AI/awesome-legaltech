@@ -294,6 +294,8 @@ Domain-specific encoder models for legal text similarity, classification, and re
 > **Note:** MCP for legal is an emerging ecosystem. Many servers are early-stage community projects. Always verify data accuracy and jurisdiction coverage before use in legal practice.
 
 ---
+- [Determination Data Risk Desk](https://determinationdata.com/statutory-desk/?sku=DD-LINTER-149&gate=certificate&src=gh-pr-awesome-legaltech) - **[🇺🇸 US]** Remote MCP server and CLI for zero-upload counterparty statutory screening over 56,037 sealed public-record risk keys (federal liens and debarment, OSHA/EPA/FDA enforcement records, ERISA filings, UK insolvency, cross-border liens). Free hit/no-hit probe; raw records are one-time licensed packs.
+
 ## Agent Skills
 
 [Agent skills](https://www.anthropic.com/news/skills) — portable instruction sets that load into AI coding agents (Claude Code, Cursor, Codex, and other agentic IDEs) to give them domain expertise for legal work.
